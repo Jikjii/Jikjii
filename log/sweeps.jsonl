@@ -316,3 +316,9 @@
 {"t": "2026-12-09T11:26:44Z", "id": "open-docket", "state": "private", "http": null, "ci": null, "repo": "missing"}
 {"t": "2026-12-09T11:26:44Z", "id": "uma", "state": "private", "http": null, "ci": null, "repo": "missing"}
 {"t": "2026-12-09T11:26:44Z", "id": "hire-signal", "state": "private", "http": null, "ci": null, "repo": "missing"}
+{"t": "2026-12-10T03:04:56Z", "id": "marginlab", "state": "up", "http": {"ok": true, "code": 200, "ms": 267}, "ci": null, "repo": null}
+{"t": "2026-12-10T03:04:56Z", "id": "crewroom", "state": "down", "http": {"ok": false, "code": 503, "ms": 129}, "ci": null, "repo": "public", "pushed": "2026-09-23T23:18:12Z"}
+{"t": "2026-12-10T03:04:56Z", "id": "edgar-instrument", "state": "private", "http": null, "ci": null, "repo": "missing"}
+{"t": "2026-12-10T03:04:56Z", "id": "open-docket", "state": "private", "http": null, "ci": null, "repo": "missing"}
+{"t": "2026-12-10T03:04:56Z", "id": "uma", "state": "private", "http": null, "ci": null, "repo": "missing"}
+{"t": "2026-12-10T03:04:56Z", "id": "hire-signal", "state": "private", "http": null, "ci": null, "repo": "missing"}
